@@ -7,6 +7,7 @@ tags = ["ga/model"]
 aliases = ["PGA incidence"]
 +++
 
+# In PGA, incidence is the wedge
 A point $p$ lies on a plane $pi$ exactly when their wedge vanishes:
 
 ```typst
@@ -15,8 +16,18 @@ p and pi = 0.
 
 That is the plane equation read as a statement about blades: the point is
 inside the subspace the plane represents. Nothing is contracted, nothing is
-normalised, and no metric is used. It works because the point *is* the
-intersection of three planes: if one of them is $pi$, the wedge is dependent.
+normalised, and no metric is used. Writing the point as
+$p = e_123 - x e_230 + y e_130 - z e_120$ and the plane as
+$pi = n_1 e_1 + n_2 e_2 + n_3 e_3 - d e_0$
+([[498aa9d8|PGA objects live at fixed grades]]), their wedge expands directly to
+
+```typst
+p and pi = (n_1 x + n_2 y + n_3 z - d) e_1230 = (bold(n) dot bold(x) - d) I,
+```
+
+which vanishes if and only if $bold(n) dot bold(x) = d$. Geometrically, the
+point *is* the intersection of three planes: if a fourth plane $pi$ passes
+through the same point, the four planes are linearly dependent.
 
 ```ocaml
 open Geom

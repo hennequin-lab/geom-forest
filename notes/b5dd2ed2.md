@@ -7,6 +7,7 @@ tags = ["ga/foundation"]
 aliases = ["Poincare complement", "complement"]
 +++
 
+# In a degenerate algebra the dual becomes the complement
 The Hodge star needs an invertible [[afad7126|The pseudoscalar is the whole space as one blade]], which a
 [[d26e47d0|degenerate signature]] forbids. What survives is index
 complement: for each basis blade $e_A$, the blade $e_(A^c)$ whose index set is

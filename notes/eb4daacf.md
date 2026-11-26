@@ -7,6 +7,7 @@ tags = ["ga/model"]
 aliases = ["point at infinity", "einf"]
 +++
 
+# e∞ is the point at infinity
 The vector $e_oo = e_4 + e_5$ is null, but it is not on the point slice:
 $e_oo dot e_oo = 0$, not $-1$. It is the extra point of the conformal
 compactification $RR^3 union {infinity}$, and it plays a structural role far

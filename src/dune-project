@@ -1,0 +1,26 @@
+(lang dune 3.24)
+
+(name geom_forest_figures)
+
+(implicit_transitive_deps false)
+
+(pin
+ (url "../../murder")
+ (package
+  (name geom))
+ (package
+  (name cmdargs)))
+
+(package
+ (name geom_forest_figures)
+ (allow_empty)
+ (synopsis "geom-viz figure generators and numerical checks for geom-forest")
+ (depends
+  (ocaml
+   (>= 5.5.0))
+  dune
+  cmdargs
+  nx
+  rune
+  hugin
+  geom))

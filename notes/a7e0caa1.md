@@ -7,6 +7,7 @@ tags = ["ga/foundation"]
 aliases = ["even subalgebra"]
 +++
 
+# The even subalgebra holds the rotations
 The even-grade elements of an $n$-dimensional Clifford algebra close under
 multiplication, so they form a subalgebra of dimension $2^(n-1)$: half of the
 $2^n$ basis blades have an even number of factors. It contains the scalars and

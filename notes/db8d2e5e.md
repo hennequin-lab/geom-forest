@@ -7,6 +7,7 @@ tags = ["ga/motion"]
 aliases = ["adjoint"]
 +++
 
+# The adjoint turns a sandwich into a matrix
 For a fixed versor $V$, the sandwich $X |-> V X V^(-1)$ is linear in $X$, so it
 is a matrix in the blade basis. That matrix is the adjoint. For the dense
 algebra it is $32 times 32$; for a motor it is the usual $6 times 6$ adjoint of

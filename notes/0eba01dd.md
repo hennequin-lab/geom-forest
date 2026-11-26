@@ -7,7 +7,8 @@ tags = ["map"]
 aliases = ["reading paths"]
 +++
 
-The [[771f54e6|forest map]] is a graph, not a book. These four paths are the ones
+# Four reading paths through the forest
+The [[index|forest map]] is a graph, not a book. These four paths are the ones
 that make sense; each is short and self-contained.
 
 ## 1. The five-minute version
@@ -33,7 +34,7 @@ The long path, in dependency order: [[93d1da38|Cl(4,1) is the conformal model of
 [[1656ed74|A sphere is a vector]] and [[7d7f29a7|A plane is a vector]] for the two kinds of vector object,
 [[86c369c2|Round versus flat: the e∞ contraction decides]] for the dichotomy between them, then [[92485a1e|A line is a 2-blade]],
 [[35a861f2|A circle is a 2-blade]], [[f862a6f6|A point pair is a hyperbolic 2-blade]] and [[5d4f04c6|Wedge the points, then dualise]] for the rest of the
-object layer. [[decc193a|The working representation stores the lower grade]] is the summary table; read it twice.
+object layer. [[decc193a|The working representation stores the lower grade]] is the summary table; read it twice. Then see how the algebra simplifies classical geometric constructions: [[220225e1|Meet in CGA: spheres and planes intersect by wedging]], [[68e94c61|Piercing a sphere with a line and splitting a point pair]], [[669450cb|Reflections and spherical inversions are grade-1 sandwiches]], and [[36597af9|Tangent planes, tangent lines and bisectors from e∞]].
 
 ## 4. The software path
 
@@ -46,7 +47,7 @@ comparison with matrices, quaternions and dual quaternions, and
 
 ## Where the pictures are
 
-[[68469ff7|The gallery]] collects all fifteen figures in one page.
+[[68469ff7|The gallery]] collects all nineteen figures in one page.
 [[b8a939ad|The geom-viz rendering model]] explains the renderer, [[ade8fd66|The camera projects by a PGA meet]] the camera, and
 [[7c7870c2|Adapters from algebra objects to primitives]] the three lines of code that turn a conformal sphere into a
 drawable primitive.

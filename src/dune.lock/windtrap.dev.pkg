@@ -1,0 +1,14 @@
+(version dev)
+
+(build
+ (all_platforms ((dune))))
+
+(depends
+ (all_platforms (ocaml)))
+
+(source
+ (fetch
+  (url
+   git+https://github.com/invariant-hq/windtrap.git#6423db76370e35dfefa0fa2e7a8e6318323b8d81)))
+
+(dev)

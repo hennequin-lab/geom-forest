@@ -1,0 +1,4 @@
+(executable
+ (name generate_figures)
+ (modules generate_figures)
+ (libraries cmdargs geom geom.viz nx rune hugin.gg hugin.vg hugin.font))
